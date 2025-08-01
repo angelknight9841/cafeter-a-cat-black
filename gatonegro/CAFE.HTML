@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafeteria</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="">
+</head>
+<body>
+ 
+  <!-- Barra de navegación centrada con Bootstrap -->
+<nav class="navbar navbar-expand-lg bg-light px-4">
+  <div class="container-fluid">
+ 
+    <!-- Logo al inicio -->
+    <a class="navbar-brand me-3" href="#">
+<img src="img/cafe negro.png" alt="Logo" width="80" height="80">
+    </a>
+ 
+    <!-- Botón responsive para móviles -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+ 
+    <!-- Menú colapsable -->
+    <div class="collapse navbar-collapse justify-content-center barra panel" id="menuPrincipal">
+      <ul class="navbar-nav mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Acerca de</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Menú</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Eventos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Chefs</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Galería</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contáctanos</a></li>
+      </ul>
+    </div>
+ 
+    <!-- Botón de reserva al final -->
+    <div class="d-none d-lg-block">
+      <a class="btn btn-danger" href="#sobre-nosotros">Reserva</a>
+    </div>
+ 
+  </div>
+</nav>
+ 
+  <!-- Hero -->
+  <div class="container py-5 d-flex justify-content-between align-items-center">
+    <div>
+      <h1>Donde el café sabe a recuerdos</h1>
+      <p> Ven y disfuta de una taza de café, en un espacio difrente y único.  Donde podras preparar tu café a tu gusto como en tu casa.</p>
+      <div class="d-flex gap-2">
+        <a href="#sobre-nosotros" class="btn boton-rojo">Haz tu reserva</a>
+        <a href="#" class="btn boton-amarillo">Visita nuestro Menú</a>
+      </div>
+    </div>
+    <div class="imagen-circular"> <img class ="rounded-circle mb-3" src="img/mejor cafe gourmet.png" alt=""></div>
+  </div>
+ 
+  <!-- seccion Sobre Nosotros -->
+
+  <section class="py-5 seccion-morada text-center bg-black " id="sobre-nosotros">
+    
+     <div class="container-fluid">                  
+
+    <h2 class=" text-center text-white fw-bold mb-5">Conozca más Sobre Nosotros</h2>  
+  
+    <div class="row align-items-center"> 
+
+      <div class=" col-md-6 mb-4 mb-md-0"> 
+
+
+        <div class="ratio ratio-16x9"> 
+          <iframe src="https://www.youtube.com/embed/nyDnQQSUfL0?si=VELSAZz0QB1bOrUs" title="Tour cafetería" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        </div> 
+      </div> 
+      <div class="col-md-6 "> 
+      <h4 class="text-white"> <strong>Del campo a tu taza</strong></h4>
+        <p class=" text-white">Cada grano cuenta una historia y cada historia trae recuerdos   </p>
+      </div>
+         </div >
+          <div class="container-fluid align-items-center justify-content-center ">
+      </div>
+    </div>
+
+    <!--- incio de boton de reserva --> 
+    <div class=" bg-warning py-5 ">
+         <a href="https://wa.me/50699999999" target="_blank" class="  btn-btn-whatsapp mt-3 ">Reserva con Nosotros <i class="bi bi-whatsapp"></i></a>
+       </div> 
+      
+  
+  </section>
+ 
+  <!-- Por qué Elegirnos -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-md-3 tarjeta-roja p-3 rounded">
+          <h5>Por qué Elegirnos</h5>
+          <p>Lorem ipsum dolor sit amet, consectetur.</p>
+        </div>
+        <div class="col-md-3 p-3">
+          <h5>Ventaja 1</h5>
+          <p>Lorem ipsum dolor sit amet.</p>
+        </div>
+        <div class="col-md-3 p-3">
+          <h5>Ventaja 2</h5>
+          <p>Lorem ipsum dolor sit amet.</p>
+        </div>
+        <div class="col-md-3 p-3">
+          <h5>Ventaja 3</h5>
+          <p>Lorem ipsum dolor sit amet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- Menú-->
+  <section class="py-5 seccion-morada text-center">
+     <div class="container mt-3">
+
+
+      <!-- Menú de navegación -->
+<section class="py-5 seccion-morada text-center">
+  <h2>Nuestro Menú</h2>
+  <div class="container mt-3">
+    
+  <!----SECCION DE TAGS 1 BORRADOR -->
+
+
+<nav>
+<div class="nav nav-tabs" id="nav-tab" role="tablist">
+ 
+  <button class="nav-link active" id="nav-home-tab" data-bs-toggle="tab" data-bs-target="#nav-home" type="button" role="tab" aria-controls="nav-home" aria-selected="true">Cafe</button>
+  <button class="nav-link" id="nav-profile-tab" data-bs-toggle="tab" data-bs-target="#nav-profile" type="button" role="tab" aria-controls="nav-profile" aria-selected="false">coca cola</button>
+  <button class="nav-link" id="nav-contact-tab" data-bs-toggle="tab" data-bs-target="#nav-contact" type="button" role="tab" aria-controls="nav-contact" aria-selected="false"> cafe frio</button>
+
+</div>
+
+<div class="tab-content" id="nav-tabContent">
+<div class="tab-pane fade show active" id="nav-home" role="tabpanel" aria-labelledby="nav-cafe-tab" tabindex="0"> <div class="tab-pane fade show active" id="desayuno" role="tabpanel">
+<div class="row align-items-center  ">
+
+  <!-- seccion de cartas-->
+  <div class="col-md-4"> <!--- carat 1-->
+    <div class="card mb-3">
+      <div class="card-body">
+        <h5 class="card-title">Pancakes</h5>
+        <p class="card-text">Servidos con frutas y miel.</p>
+
+        <img src="img/mejor cafe gourmet.png" alt=" imagen de cafe" width="300px" height="300px">
+      </div>
+
+      
+    </div>
+
+    <div class="card mb-3"> <!--- carta-->
+      <div class="card-body">
+        <h5 class="card-title">Pancakes</h5>
+        <p class="card-text">Servidos con frutas y miel.</p>
+
+        <img src="img/mejor cafe gourmet.png" alt=" imagen de cafe" width="300px" height="300px">
+      </div>
+
+      
+    </div>
+
+
+  </div>
+</div>
+
+</nav>
+ 
+   
+
+  <!-- cafes tradiconales 
+    <div id="desayuno" class="mb-5">
+      <h3>Desayuno</h3>
+      <div class="row justify-content-center mt-3">
+        <div class="col-md-4">
+          <div class="card">
+            <div class="card-body">
+              <h5 class="card-title">Pancakes</h5>
+              <p class="card-text">Deliciosos con miel y frutas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+ 
+    cafes frios
+    <div id="almuerzo" class="mb-5">
+      <h3>Almuerzo</h3>
+      <div class="row justify-content-center mt-3">
+        <div class="col-md-4">
+          <div class="card">
+            <div class="card-body">
+              <h5 class="card-title">Casado</h5>
+              <p class="card-text">Arroz, frijoles, carne, ensalada y plátano maduro.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+ 
+     Cafes exportados
+    <div id="cena" class="mb-5">
+      <h3>Cena</h3>
+      <div class="row justify-content-center mt-3">
+        <div class="col-md-4">
+          <div class="card">
+            <div class="card-body">
+              <h5 class="card-title">Sopa de Mariscos</h5>
+              <p class="card-text">Una opción cálida y nutritiva.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+ 
+    cafes con helados 
+    <div id="postres" class="mb-5">
+      <h3>Postres</h3>
+      <div class="row justify-content-center mt-3">
+        <div class="col-md-4">
+          <div class="card">
+            <div class="card-body">
+              <h5 class="card-title">Tres Leches</h5>
+              <p class="card-text">Clásico postre costarricense.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+ 
+     cafes con licor
+    <div id="bebidas" class="mb-5">
+      <h3>Bebidas</h3>
+      <div class="row justify-content-center mt-3">
+        <div class="col-md-4">
+          <div class="card">
+            <div class="card-body">
+              <h5 class="card-title">Batido Natural</h5>
+              <p class="card-text">De frutas frescas al gusto.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+ 
+  </div> cierre container -->
+</section>
+
+<!-- Menú de navegación con tabs 
+<section class="py-5 seccion-morada text-center">
+  <h2>Nuestro Menú</h2>
+  <div class="container mt-4">-->
+ 
+    <!-- Navegación tipo pestañas 
+    <ul class="nav nav-tabs justify-content-center mb-4" id="menuTabs" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#desayuno" type="button" role="tab">Desayuno</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#almuerzo" type="button" role="tab">Almuerzo</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#cena" type="button" role="tab">Cena</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#postres" type="button" role="tab">Postres</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#bebidas" type="button" role="tab">Bebidas</button>
+      </li>
+    </ul>-->
+ 
+    <!-- Contenido de cada categoría (solo uno visible a la vez) 
+    <div class="tab-content text-start" id="contenidoMenu">
+ 
+     
+      <div class="tab-pane fade show active" id="desayuno" role="tabpanel">
+        <div class="row justify-content-center">
+          <div class="col-md-4">
+            <div class="card mb-3">
+              <div class="card-body">
+                <h5 class="card-title">Pancakes</h5>
+                <p class="card-text">Servidos con frutas y miel.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+ 
+     
+      <div class="tab-pane fade" id="almuerzo" role="tabpanel">
+        <div class="row justify-content-center">
+          <div class="col-md-4">
+            <div class="card mb-3">
+              <div class="card-body">
+                <h5 class="card-title">Casado típico</h5>
+                <p class="card-text">Arroz, frijoles, carne, ensalada y plátano maduro.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+ 
+     
+      <div class="tab-pane fade" id="cena" role="tabpanel">
+        <div class="row justify-content-center">
+          <div class="col-md-4">
+            <div class="card mb-3">
+              <div class="card-body">
+                <h5 class="card-title">Sopa de mariscos</h5>
+                <p class="card-text">Cálida y sabrosa para terminar el día.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+ 
+    
+      <div class="tab-pane fade" id="postres" role="tabpanel">
+        <div class="row justify-content-center">
+          <div class="col-md-4">
+            <div class="card mb-3">
+              <div class="card-body">
+                <h5 class="card-title">Tres leches</h5>
+                <p class="card-text">Postre tradicional dulce y cremoso.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+ 
+      
+      <div class="tab-pane fade" id="bebidas" role="tabpanel">
+        <div class="row justify-content-center">
+          <div class="col-md-4">
+            <div class="card mb-3">
+              <div class="card-body">
+                <h5 class="card-title">Batido natural</h5>
+                <p class="card-text">Hecho con frutas frescas al gusto.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+ 
+    </div> 
+  </div>
+</section>-->
+
+
+
+
+<!--seccion de cards---->
+
+   
+  <!--Especialidad del Chef --->
+  <section class="py-5 seccion-morada text-center">
+    <h2>Especialidad del Chef</h2>
+    <div class="container mt-4">
+      <div class="row justify-content-center">
+        <div class="col-md-3 mb-3">
+          <div class="card">
+            <div class="bg-secondary text-white p-4">Imagen</div>
+            <div class="card-body">
+              <h5 class="card-title">Especialidad 1</h5>
+              <p class="card-text">Texto adicional sobre el platillo.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 mb-3">
+          <div class="card">
+            <div class="bg-secondary text-white p-4">Imagen</div>
+            <div class="card-body">
+              <h5 class="card-title">Especialidad 2</h5>
+              <p class="card-text">Texto adicional sobre el platillo.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 mb-3">
+          <div class="card">
+            <div class="bg-secondary text-white p-4">Imagen</div>
+            <div class="card-body">
+              <h5 class="card-title">Especialidad 3</h5>
+              <p class="card-text">Texto adicional sobre el platillo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+</div>
+ </div>
+
+<div class="tab-pane fade" id="nav-profile" role="tabpanel" aria-labelledby="nav-profile-tab" tabindex="0"> coca cola</div>
+
+
+
+<div class="tab-pane fade" id="nav-contact" role="tabpanel" aria-labelledby="nav-contact-tab" tabindex="0"> cafe frio </div>
+ 
+  <!-- Testimonios -->
+  <section class="py-5 text-center">
+    <h2>Qué dicen de Nosotros</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur.</p>
+    <div class="icono-grande">❓</div>
+  </section>
+ 
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+</body>
+</html>

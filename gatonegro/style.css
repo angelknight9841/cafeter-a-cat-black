@@ -1,0 +1,43 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+.iconos :hover{
+width: 100px;
+   color: rgb(0, 0, 0);
+  
+}
+.iconos{
+   display: flex;
+   flex-wrap: wrap;
+   width: 100%;
+  
+}
+i{  
+    color: rgb(15, 163, 207);
+    font-size: 40px;
+
+}
+i :hover{
+    color: beige;
+}
+.barra-de-navegacion{
+
+    background-image: url();
+    background-repeat: no-repeat;
+   
+    align-items: center;
+    background-size: cover;
+}
+.barra-panel :hover{
+     border-radius: 20px;
+     color: rgb(255, 255, 255);
+     font-size: 15px;
+     background-color: rgb(97, 97, 97);
+}
+a{ width: 100px;
+
+ }

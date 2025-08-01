@@ -1,0 +1,187 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+ 
+.barra-panel{
+background-color: #9b5c28b9;
+align-items: center;
+}
+
+.barra-panel :hover{
+     border-radius: 20px;
+     color: rgb(255, 255, 255);
+     font-size: 15px;
+     background-color: rgb(160, 38, 38);
+}
+a{ width: 100px;
+
+ }
+
+.menu a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: black;
+}
+ 
+.boton-reserva {
+  background-color: rgb(155, 119, 119);
+  color: white;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+ 
+/* Sección principal */
+.seccion-principal {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  background-color: #f9f9f9;
+}
+ 
+.texto-principal {
+  width: 50%;
+}
+ 
+
+/* Botones */
+.botones a {
+
+
+  display: inline-block;
+  margin-right: 10px;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: white;
+}
+.botones a :hover{
+
+    background-color: #9c5d29;
+}
+ 
+.boton-amarillo {
+  background-color: #9c5d29;
+  color: black;
+}
+ 
+/* Sobre Nosotros */
+.seccion-sobre-nosotros {
+  background-color: #dddaf2;
+  padding: 40px;
+  text-align: center;
+}
+ 
+.contenido-nosotros {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+ 
+.video {
+  width: 300px;
+  height: 200px;
+  background-color: #3498db;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+ 
+.boton-whatsapp {
+  background-color: rgb(172, 36, 36);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 20px;
+}
+ 
+/* Razones para elegirnos */
+.seccion-razones {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px;
+  background-color: white;
+}
+ 
+.caja {
+  width: 20%;
+  padding: 20px;
+  background-color: #f0f0f0;
+  text-align: center;
+  border-radius: 8px;
+}
+ 
+.caja.roja {
+  background-color: red;
+  color: white;
+}
+ 
+/* Menú */
+.seccion-menu {
+  background-color: #cecce9;
+  padding: 40px;
+  text-align: center;
+}
+ 
+.categorias {
+  margin: 20px 0;
+}
+ 
+.categorias button {
+  margin: 5px;
+  padding: 10px 15px;
+  background-color: #eee;
+  border: none;
+  cursor: pointer;
+}
+ 
+.categorias .activo {
+  background-color: #3498db;
+  color: white;
+}
+ 
+.tarjetas-menu {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+ 
+/* Especialidad del chef */
+.seccion-chef {
+  background-color: #cecce9;
+  padding: 40px;
+  text-align: center;
+}
+ 
+.tarjetas-chef {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+ 
+.tarjeta {
+  width: 200px;
+  height: 120px;
+  background-color: #eeeeee;
+  padding: 15px;
+  border-radius: 6px;
+  text-align: center;
+}
+ 
+/* Testimonios */
+.seccion-testimonios {
+  background-color: white;
+  padding: 40px;
+  text-align: center;
+}
+ 
+.icono-pregunta {
+  font-size: 60px;
+  margin-top: 20px;
+}
